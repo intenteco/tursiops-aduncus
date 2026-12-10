@@ -1,0 +1,21 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/tursiops-aduncus> a eco:MammalSpecimen ;
+    dct:title "Indo-Pacific Bottlenose Dolphin" ;
+    dwc:scientificName "Tursiops aduncus" ;
+    dwc:vernacularName "Indo-Pacific bottlenose dolphin" ;
+    dwc:order "Artiodactyla" ;
+    dwc:family "Delphinidae" ;
+    eco:bodyPlan "cetacean" ;
+    eco:bodyLengthM "2.4"^^xsd:decimal ;
+    eco:spanM "2.31876"^^xsd:decimal ;
+    eco:adultMassKg "140.0"^^xsd:decimal ;
+    eco:groundContact "basal_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/tursiops-aduncus#socket_paw_or_fluke> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/tursiops-aduncus#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/tursiops-aduncus#socket_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/tursiops-aduncus#socket_blowhole_or_muzzle> .

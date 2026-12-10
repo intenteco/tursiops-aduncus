@@ -1,0 +1,70 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// tursiops-aduncus runtime actuation. Hooks: on_spawn, on_tick, on_trigger, on_macro, summarize_observation.
+// Clips: FlukeCruiseSwim SurfaceBlowholeBreathe BreachAndTailSlap
+
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
+
+pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
+    return {
+        entity_iri: "https://ecopunk.org/entity/taxa/tursiops-aduncus",
+        domain: "biosphere",
+        grounded_datum_y_m: terrain_y,
+        mechanism_state: "FlukeCruiseSwim",
+        body_plan: "cetacean",
+        epoch_year: clamp(epoch_year, 2013.0, 2026.0),
+        non_violent: true
+    };
+}
+
+pure fn on_tick(speed_ms: f64, time_s: f64, wind_ms: f64) {
+    let two_pi = 6.283185307179586;
+    let breath = 0.5 + 0.5 * math.sin(two_pi * 0.45 * time_s);
+    let gait = clamp(speed_ms / 2.5, 0.0, 1.0);
+    return {
+        morph_breath: breath,
+        clip_weight_rest: 1.0 - gait,
+        clip_weight_active: gait,
+        wind_ms: clamp(wind_ms, 0.0, 16.0)
+    };
+}
+
+pure fn on_trigger(trigger_id: f64, distance_m: f64) {
+    let near_actor = if distance_m < 32.0 { 1.0 } else { 0.0 };
+    return {
+        trigger_id: trigger_id,
+        proximity_wake: near_actor,
+        named_triggers: "trigger_whale_lookout_breach trigger_surface_breathe trigger_fluke_cruise trigger_inspect_specimen",
+        roadside_or_vessel_yield: near_actor,
+        non_violent: true
+    };
+}
+
+pure fn on_macro(macro_id: f64, season_01: f64) {
+    return {
+        macro_id: macro_id,
+        season_01: clamp(season_01, 0.0, 1.0),
+        phenology_blend: clamp(season_01, 0.0, 1.0)
+    };
+}
+
+pure fn summarize_observation(satiety_01: f64, visitors: f64) {
+    return {
+        entity_iri: "https://ecopunk.org/entity/taxa/tursiops-aduncus",
+        asset_class: "fauna",
+        load_01: clamp(satiety_01, 0.0, 1.0),
+        visitor_count: visitors,
+        summary: "tursiops-aduncus cetacean planted at y=0; triggers trigger_whale_lookout_breach trigger_surface_breathe trigger_fluke_cruise trigger_inspect_specimen"
+    };
+}
+
+let sample_spawn = on_spawn(0.0, 2024.0);
+let sample_tick = on_tick(0.2, 0.8, 1.5);
+let sample_trigger = on_trigger(1.0, 12.0);
+let sample_macro = on_macro(1.0, 0.4);
+let sample_summary = summarize_observation(0.6, 1.0);
