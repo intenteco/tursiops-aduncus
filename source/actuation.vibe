@@ -12,7 +12,7 @@ pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
 
 pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
     return {
-        entity_iri: "https://ecopunk.org/entity/taxa/tursiops-aduncus",
+        entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/tursiops-aduncus",
         domain: "biosphere",
         grounded_datum_y_m: terrain_y,
         mechanism_state: "FlukeCruiseSwim",
@@ -55,7 +55,7 @@ pure fn on_macro(macro_id: f64, season_01: f64) {
 
 pure fn summarize_observation(satiety_01: f64, visitors: f64) {
     return {
-        entity_iri: "https://ecopunk.org/entity/taxa/tursiops-aduncus",
+        entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/tursiops-aduncus",
         asset_class: "fauna",
         load_01: clamp(satiety_01, 0.0, 1.0),
         visitor_count: visitors,
@@ -68,3 +68,9 @@ let sample_tick = on_tick(0.2, 0.8, 1.5);
 let sample_trigger = on_trigger(1.0, 12.0);
 let sample_macro = on_macro(1.0, 0.4);
 let sample_summary = summarize_observation(0.6, 1.0);
+
+let host_dispatch = capability.invoke("biosphere.fauna.step_kinematics", {
+    entity_iri: "https://ns.civics.au/entity/taxa/tursiops-aduncus",
+    asset_class: "fauna",
+    state: sample_spawn
+});

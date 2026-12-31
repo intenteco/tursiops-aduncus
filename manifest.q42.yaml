@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/tursiops-aduncus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/tursiops-aduncus"
 "@type": "HypermediaAssetManifest"
 name: "tursiops-aduncus"
 slug: "tursiops-aduncus"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:2b2649219d899eb2ba00553f7c14acaee83b5d608e4daa481cadb419e0f9027d"
   pre_upgrade_sha256: "2b2649219d899eb2ba00553f7c14acaee83b5d608e4daa481cadb419e0f9027d"
+
+spatial_boundaries:
+  aabb_min_m: [-0.5629, -0.0, -1.1634]
+  aabb_max_m: [0.5629, 0.5505, 1.1553]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
