@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1353344,
-    "path": "\\\\?\\C:\\github\\eco-intent\\tursiops-aduncus\\dist\\tursiops-aduncus-pbr.10d",
+    "path": "tursiops-aduncus/dist/tursiops-aduncus-pbr.10d",
     "sha256": "6426aac6c4e5f6a6b6ed5a149210e8923af7fc4ca290ebcbabfdb02225c234c5"
   },
   "textures": {
     "asset_key": "outputs/tursiops-aduncus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\tursiops-aduncus\\dist\\tursiops-aduncus.hmc",
+    "hmc_path": "tursiops-aduncus/dist/tursiops-aduncus.hmc",
     "hmc_sha256": "0f1d8bddd55c2cd5b0981d36d44c3018613ff434bc9d5c50bcb90fb352292ce3",
     "requested": 2,
     "resident": 2
