@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 3.001329183578491,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1353344,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_tursiops-aduncus_89azahr7\\tursiops-aduncus-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\tursiops-aduncus\\dist\\tursiops-aduncus-pbr.10d",
     "sha256": "6426aac6c4e5f6a6b6ed5a149210e8923af7fc4ca290ebcbabfdb02225c234c5"
   },
   "textures": {
     "asset_key": "outputs/tursiops-aduncus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_tursiops-aduncus_89azahr7\\stage\\tursiops-aduncus.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\tursiops-aduncus\\dist\\tursiops-aduncus.hmc",
     "hmc_sha256": "0f1d8bddd55c2cd5b0981d36d44c3018613ff434bc9d5c50bcb90fb352292ce3",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4780398,
+      "bytes": 689274,
       "camera_distance_applied": 3.001329183578491,
       "camera_distance_requested": 3.001329183578491,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "4bbaa02b028dcadcb53b0ec967ee7a118be8a33a595df7f5ab2b0485cfa2d68d",
-      "width": 2048
+      "height": 768,
+      "sha256": "9ec3eefeb75dfde1094fbfd311690e41282cf1fec08adaeabdb945d22c180cb9",
+      "width": 768
     },
     {
-      "bytes": 4773666,
+      "bytes": 682580,
       "camera_distance_applied": 3.001329183578491,
       "camera_distance_requested": 3.001329183578491,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "aa9fbaa8228799a3d3a3afc47be973806ab6e359b6e277bea005cf9e7bb6da9b",
-      "width": 2048
+      "height": 768,
+      "sha256": "a602bf269a9541c0faa9d3f1aa937b4df4910474fe94302e0e07adbc6575a2cf",
+      "width": 768
     },
     {
-      "bytes": 4722771,
+      "bytes": 669552,
       "camera_distance_applied": 3.001329183578491,
       "camera_distance_requested": 3.001329183578491,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "12e15507395c5a4748875e1e3a69041d40484f70d3222932b2cd9666a033a08c",
-      "width": 2048
+      "height": 768,
+      "sha256": "ac21c7820161878e31903d03ed2985fcb82f641ec063a20937e1f0ebf858cca2",
+      "width": 768
     }
   ]
 }
